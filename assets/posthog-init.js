@@ -4,5 +4,11 @@ posthog.init('phc_tVdD2EtvtAdrJR2Jg2TDobq5hd239Z8jDNEmhViipH5z', {
   persistence: 'memory',
   capture_pageview: true,
   capture_pageleave: true,
+  disable_session_recording: true,
+  autocapture: false,
+  enable_heatmaps: false,
+  capture_dead_clicks: false,
+  capture_performance: false,
+  disable_surveys: true,
 });
 posthog.register({ site: 'saltreceipts-privacy' });
